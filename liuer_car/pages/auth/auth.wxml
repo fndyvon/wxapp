@@ -1,0 +1,32 @@
+<view class="container">
+    <view class="slogan">
+        <image src="../../resource/images/w_bg.jpg"></image>
+        <view class="slogan_text">
+            <text>{{first}}</text>
+            <text>{{second}}</text>
+            <text>{{third}}</text>
+        </view>
+    </view>
+    <view class="login">
+        <text>授权登陆</text>
+        <form bindsubmit="sendFormid" reportSubmit="true">
+            <button bindgetuserinfo="onAuth" formType="submit" openType="getUserInfo" size="mini">
+        授权登陆
+      </button>
+        </form>
+    </view>
+    <view class="advantage">
+        <view class="ad1">
+            <image src="../../resource/images/w1.png"></image>
+            <text>一键挪车</text>
+        </view>
+        <view class="ad2">
+            <image src="../../resource/images/w2.png"></image>
+            <text>隐私保护</text>
+        </view>
+        <view class="ad3">
+            <image src="../../resource/images/w3.png"></image>
+            <text>精准服务</text>
+        </view>
+    </view>
+</view>

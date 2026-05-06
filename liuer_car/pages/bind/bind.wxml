@@ -1,0 +1,47 @@
+<view style="padding:30rpx">
+  <!-- 手机号输入 -->
+  <input 
+    placeholder="请输入手机号" 
+    bindinput="setMobile" 
+    value="{{mobile}}"
+    type="number" 
+    maxlength="11"
+    style="border:1px solid #eee;padding:20rpx;margin-bottom:20rpx;border-radius:8rpx" 
+  />
+  
+  <!-- 验证码输入 -->
+  <view style="display:flex;margin-bottom:20rpx">
+    <input 
+      placeholder="请输入验证码" 
+      bindinput="setCode" 
+      value="{{code}}"
+      type="number" 
+      maxlength="6"
+      style="border:1px solid #eee;padding:20rpx;border-radius:8rpx;flex:1" 
+    />
+    <button 
+      bindtap="getCode" 
+      style="margin-left:20rpx;width:200rpx;"
+      disabled="{{countdown>0 || sending}}"
+    >
+      {{countdown>0 ? countdown+'s后重发' : (sending ? '发送中...' : '获取验证码')}}
+    </button>
+  </view>
+  
+  <!-- 车牌号输入 -->
+  <input 
+    placeholder="请输入车牌号（如：京A12345）" 
+    bindinput="setCarNo" 
+    value="{{car_no}}"
+    style="border:1px solid #eee;padding:20rpx;margin-bottom:20rpx;border-radius:8rpx" 
+  />
+  
+  <!-- 绑定按钮 -->
+  <button 
+    bindtap="bindCar" 
+    type="primary" 
+    style="margin-top:40rpx;"
+  >
+    绑定车牌
+  </button>
+</view>

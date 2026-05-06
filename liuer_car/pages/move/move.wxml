@@ -1,0 +1,36 @@
+<view class="container">
+    <block wx:if="{{binding==1}}">
+        <view class="swiper-wrap">
+            <swiper autoplay="true" indicatorDots="{{false}}" interval="3000" style="width:100%">
+                <swiper-item wx:for="{{banners}}">
+                    <image class="slide-image" src="{{item}}"></image>
+                </swiper-item>
+            </swiper>
+        </view>
+        <view class="notice-wrap">
+            <view class="chepai-wrap">
+                <text class="chepaihao">{{chepai}}</text>
+            </view>
+            <view class="notice-top">
+                <text>我的爱车如果阻碍了您的车辆通过，点击下方按钮通知我，给您带来不便敬请谅解。</text>
+            </view>
+            <view class="notice-center">
+                <text>为了保护双方隐私，以下通知使用虚拟号码进行通信</text>
+            </view>
+            <view class="notice-bottom">
+                <view bind:tap="hurryMobile" class="notice-tel">
+                    <image src="../../resource/images/tel.jpg"></image>
+                </view>
+                <view class="or">
+                    <image src="../../resource/images/or.png"></image>
+                </view>
+                <view class="notice-sms">
+                    <form bindsubmit="sendTpl" reportSubmit="true">
+                        <button class="sbt" formType="submit">发送通知</button>
+                        <image src="../../resource/images/sms2.jpg"></image>
+                    </form>
+                </view>
+            </view>
+        </view>
+    </block>
+</view>

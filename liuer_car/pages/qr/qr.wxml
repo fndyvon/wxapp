@@ -1,0 +1,13 @@
+<view class="container">
+    <view class="tip-qr">
+        <text class="tip">此码为挪车体验码，剩余1次体验。请保存相册并分享给他人，扫码体验匿名挪车。</text>
+    </view>
+    <view class="qr-view">
+        <image src="{{qrimg}}"></image>
+    </view>
+    <view class="qr-do">
+        <view class="qr-save">
+            <text class="qr-save-text">保存到相册</text>
+        </view>
+    </view>
+</view>

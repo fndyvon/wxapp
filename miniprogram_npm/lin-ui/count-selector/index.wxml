@@ -1,0 +1,9 @@
+<view class="l-class container-count">
+    <view catchtap="{{count<=min||disabled?'doNothing':'reduceTap'}}" class="l-symbol-class symbol {{count<=min||disabled?'disabled':'abled'}}">
+        <text>-</text>
+    </view>
+    <view class="l-count-class count">{{count}}</view>
+    <view catchtap="{{count>=max||disabled?'doNothing':'addTap'}}" class="l-symbol-class symbol {{count>=max||disabled?'disabled':'abled'}}">
+        <text>+</text>
+    </view>
+</view>

@@ -1,0 +1,27 @@
+<view class="container">
+    <view class="banner">
+        <view class="swiper-wrap">
+            <swiper autoplay="true" indicatorDots="{{false}}" interval="3000">
+                <swiper-item wx:for="{{banners}}">
+                    <image class="slide-image" src="{{item}}"></image>
+                </swiper-item>
+            </swiper>
+        </view>
+    </view>
+    <view class="chepai-wrap" data-position="chepai">
+        <v-chepai bind:chepai="onChepai"></v-chepai>
+    </view>
+    <view class="changeBind">
+        <l-tabpanel key="one" slot="one" tab="">
+            <view class="tab-content">
+                <v-sms bind:mobile="onMobile" code="{{code}}" mobile="{{mobile}}"></v-sms>
+            </view>
+        </l-tabpanel>
+    </view>
+    <view bind:tap="onPrint" class="btn-bind">
+        <text>生成挪车码</text>
+    </view>
+    <view class="tips">
+        <text>请您先绑定车牌号，以便享受挪车服务</text>
+    </view>
+</view>

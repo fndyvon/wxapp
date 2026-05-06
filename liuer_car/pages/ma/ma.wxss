@@ -1,0 +1,104 @@
+page {
+    color: #ff3300;
+}
+
+.ma-tip {
+    margin-top: 1px;
+    padding-left: 34rpx;
+    height: 100rpx;
+    display: flex;
+    background: #ffffff;
+    align-items: center;
+    font-size: 30rpx;
+    color: #fc793e;
+}
+
+.text-tip {
+    display: inline-block;
+    margin-left: 10rpx;
+}
+
+.ma-list {
+    margin-top: 20rpx;
+}
+
+.ma-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 30rpx 30rpx;
+    background: #ffffff;
+}
+
+.ma-sign {
+    position: absolute;
+    right: 0px;
+    top: 0px;
+}
+
+.ma-sign image {
+    width: 100rpx;
+    height: 100rpx;
+}
+
+.ma-media {
+    width: 150rpx;
+    height: 150rpx;
+    margin-right: 40rpx;
+}
+
+.ma-media image {
+    width: 150rpx;
+    height: 150rpx;
+}
+
+.ma-info {
+    height: 140rpx;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.ma-che {
+    font-size: 50rpx;
+    color: #323232;
+}
+
+.ma-mobile {
+    font-size: 36rpx;
+    color: #666666;
+}
+
+.right {
+    display: flex;
+    height: 210rpx;
+}
+
+.right>view {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36rpx;
+}
+
+.right image {
+    width: 60rpx;
+    height: 60rpx;
+    margin-bottom: 10rpx;
+}
+
+.change {
+    display: flex;
+    flex-direction: column;
+    background: #708CFA;
+    color: #ffffff;
+}
+
+.del {
+    display: flex;
+    flex-direction: column;
+    background: #F34F6B;
+    color: #ffffff;
+}

@@ -1,0 +1,11 @@
+<view>
+  <view wx:for="{{list}}" wx:key="index">
+    <view>订单号：{{item.orderno}}</view>
+    <view>金额：{{item.price}}</view>
+    <view>
+      <text wx:if="{{item.status==0}}">待支付</text>
+      <text wx:elif="{{item.status==1}}">已支付</text>
+    </view>
+  </view>
+  <view wx:if="{{list.length==0}}">暂无订单</view>
+</view>

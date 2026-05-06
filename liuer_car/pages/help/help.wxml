@@ -1,0 +1,8 @@
+<import src="../../../utils/wxParse/wxParse.wxml"></import>
+<view class="container">
+    <l-card lClass="help-wrap" lTitleClass="help-title" plaintext="true" title="{{item.title}}" type="primary" wx:for="{{articles}}" wx:for-index="bindex" wx:key="id">
+        <view class="content">
+            <template is="wxParse" data="{{wxParseData:item}}" wx:if="{{bindex==index}}" wx:for="{{contentArray}}"></template>
+        </view>
+    </l-card>
+</view>

@@ -1,0 +1,16 @@
+function parseCSSText(cssText) {
+    var cssTxt = cssText.replace('/\x5c/\x5c*(.|\x5cs)*?\x5c*\x5c//g', " ").replace('/\x5cs+/g', " ");
+    var style = ({});
+    var properties = cssTxt.split(";").map((function(o) {
+        return (o.split(":").map((function(x) {
+            return (x && x.trim())
+        })))
+    }));
+    properties.forEach((function(property) {
+        var key = property[(0)];
+        var value = property[(1)];
+        style[((nt_2 = (key), null == nt_2 ? undefined : 'number' === typeof nt_2 ? nt_2 : "" + nt_2))] = value
+    }));
+    return (style)
+};
+module.exports = parseCSSText;

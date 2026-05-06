@@ -1,0 +1,4 @@
+page {
+    background: #f8f8f8;
+    font-family: 'Verdana','Microsoft Yahei';
+}

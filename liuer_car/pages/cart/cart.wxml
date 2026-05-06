@@ -1,0 +1,39 @@
+<view class="container">
+  <view bindtap="onFetchAddress" class="add-address" wx:if="{{!is_chosed}}">
+    <view class="addr-left">
+      <image src="../../resource/images/addr.png"></image>
+      <text>点击添加收货地址</text>
+    </view>
+  </view>
+
+  <view bindtap="onFetchAddress" class="show-address" wx:if="{{is_chosed}}">
+    <view>收货人：{{userName}}</view>
+    <view>电话：{{telNumber}}</view>
+    <view>地址：{{address}}</view>
+  </view>
+
+  <view class="wrapper">
+    <view class="good">
+      <text class="good-title">{{good.title}}</text>
+      <text class="good-price">¥{{good.price}}</text>
+    </view>
+
+    <view class="payinfo">
+      <text>商品金额</text>
+      <text>¥{{goodsAmountText}}</text>
+    </view>
+    <view class="payinfo">
+      <text>运费</text>
+      <text wx:if="{{postage>0}}">+ ¥{{postage}}</text>
+      <text wx:else>包邮</text>
+    </view>
+    <view class="payinfo">
+      <text>合计</text>
+      <text>¥{{totalAmountText}}</text>
+    </view>
+
+    <view bindtap="onOrder" class="to-order">
+      <text>立即支付</text>
+    </view>
+  </view>
+</view>

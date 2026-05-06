@@ -1,0 +1,14 @@
+{
+  "name": "dscx-miniprogram",
+  "version": "1.3.6",
+  "description": "沃酷挪车小程序",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "lin-ui": "^0.9.13"
+  },
+  "author": "",
+  "license": "MIT"
+}

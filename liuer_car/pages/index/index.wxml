@@ -1,0 +1,62 @@
+<import src="../../../utils/wxParse/wxParse.wxml"></import>
+<view class="container">
+    <view class="swiper-wrap">
+        <swiper autoplay="true" indicatorDots="true" interval="3000" style="width:100%">
+            <swiper-item wx:for="{{banners}}">
+                <image class="slide-image" src="{{item}}"></image>
+            </swiper-item>
+        </swiper>
+    </view>
+    <view class="menu">
+        <l-grid lClass="menu-wrap" lClassGrid="grid-item" rowNum="4" showBorder="{{true}}">
+            <l-grid-item bind:lintap="onGridTap" data-url="{{item.linkurl}}" key="{{index}}" slot="{{index}}" wx:for="{{menus}}" wx:key="{{index}}">
+                <image src="{{item.icon}}"></image>
+                <view class="text">{{item.name}}</view>
+            </l-grid-item>
+        </l-grid>
+    </view>
+    <view class="wrap">
+        <view class="advantage">
+            <view class="adv-info">
+                <view class="adv-item">
+                    <image src="/liuer_car/resource/images/a1.png"></image>
+                    <text class="adv-text">隐私保护</text>
+                    <text class="adv-desc">
+                        <text>匿名打电话</text>
+                        <text>信息无泄漏</text>
+                    </text>
+                </view>
+                <view class="adv-item">
+                    <image src="/liuer_car/resource/images/a2.png"></image>
+                    <text class="adv-text">快速便捷</text>
+                    <text class="adv-desc">
+                        <text>微信扫码</text>
+                        <text>一键通知挪车</text>
+                    </text>
+                </view>
+                <view class="adv-item">
+                    <image src="/liuer_car/resource/images/a3.png"></image>
+                    <text class="adv-text">多管齐下</text>
+                    <text class="adv-desc">
+                        <text>多通道触达</text>
+                        <text>电话短信推送</text>
+                    </text>
+                </view>
+            </view>
+        </view>
+        <view class="diy-wrap">
+            <view class="diy-title">
+                <text>{{diy_title}}</text>
+            </view>
+            <view class="diy-content">
+                <template is="wxParse" data="{{wxParseData:diy_content.nodes}}"></template>
+            </view>
+        </view>
+        <view class="quick-scan">
+            <view class="scan-wrap"></view>
+        </view>
+        <view class="demo">
+            <text bind:tap="onPrint" class="demo-text">线上体验</text>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,104 @@
+.order-item {
+    background: #ffffff;
+    margin-top: 0px;
+    margin: 0 0rpx 26rpx;
+}
+
+.order-title {
+    display: flex;
+    justify-content: space-between;
+    height: 80rpx;
+    padding: 0 20rpx;
+    line-height: 80rpx;
+    font-size: 26rpx;
+    color: #444444;
+    border-bottom: 1px dashed #ececec;
+}
+
+.order-detail {
+    padding: 30rpx;
+    display: flex;
+}
+
+.order-media {
+    width: 130rpx;
+    height: 130rpx;
+    margin-right: 30rpx;
+}
+
+.order-media image {
+    width: 130rpx;
+    height: 130rpx;
+}
+
+.order-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.order-good {
+    display: flex;
+    justify-content: space-between;
+}
+
+.order-good .good-name {
+    font-size: 30rpx;
+    color: #333333;
+    font-weight: bold;
+}
+
+.order-price {
+    font-size: 26rpx;
+    color: #666666;
+}
+
+.order-desc {
+    font-size: 26rpx;
+    color: #777;
+}
+
+.order-do {
+    padding: 0 20rpx;
+    border-top: 1px dashed #ececec;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80rpx;
+}
+
+.order-amount text {
+    font-size: 26rpx;
+    color: #333333;
+}
+
+.tobuy {
+    background: #0099cc;
+    color: #ffffff;
+    padding: 3px 5px;
+    border-radius: 2px;
+    font-size: 26rpx;
+}
+
+.order-amount {
+    display: flex;
+    align-items: center;
+}
+
+.order-buy {
+    display: flex;
+    align-items: center;
+}
+
+.order-amount .red_price {
+    color: #ff3300;
+}
+
+.isbuy {
+    background: #04be02;
+}
+
+.issend {
+    background: #ff8acc;
+}

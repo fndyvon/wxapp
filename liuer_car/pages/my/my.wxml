@@ -1,0 +1,44 @@
+<view class="container">
+    <view class="user">
+        <view class="user-avatar">
+            <open-data type="userAvatarUrl"></open-data>
+        </view>
+        <view class="user-info">
+            <view class="nickname">
+                <open-data type="userNickName"></open-data>
+            </view>
+            <text class="utips">感谢使用，以下为您的相关信息</text>
+        </view>
+    </view>
+    <view class="statistic">
+        <view bind:tap="goOrder" class="order">
+            <text class="order-num">{{orders}}</text>
+            <text class="order-tips">订单/笔</text>
+        </view>
+        <view bind:tap="goMa" class="ma">
+            <text class="ma-num">{{mas}}</text>
+            <text class="ma-tips">挪车码/张</text>
+        </view>
+    </view>
+    <view class="list-help">
+        <l-list icon="order" lClass="list-item" lClassIcon="iconfont" title="我的订单" url="../order/order"></l-list>
+        <l-list icon="help" lClass="list-item" lClassIcon="iconfont" title="帮助中心" url="../help/help"></l-list>
+    </view>
+    <view class="list-help">
+        <view class="temp">
+            <form bindsubmit="sendFormid" reportSubmit="true">
+                <button formType="submit">发送通知</button>
+            </form>
+            <l-list icon="notification" lClass="list-item" lClassIcon="iconfont" lClassRight="tmpcount" tagContent="{{count}}次" tagPosition="right" title="增加模版消息次数"></l-list>
+        </view>
+    </view>
+    <view class="list-help">
+        <view class="customer">
+            <button bindcontact="handleContact" openType="contact">在线客服</button>
+            <l-list icon="customer-service" lClass="list-item" lClassIcon="iconfont" title="在线客服"></l-list>
+        </view>
+    </view>
+</view>
+<view class="quick-scan">
+    <view class="scan-wrap"></view>
+</view>

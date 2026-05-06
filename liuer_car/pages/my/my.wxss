@@ -1,0 +1,139 @@
+.user {
+    display: flex;
+    flex-direction: row;
+    justify-items: baseline;
+    background: #4c73ff;
+    padding-top: 70rpx;
+    height: 255rpx;
+}
+
+.user-avatar {
+    width: 126rpx;
+    height: 126rpx;
+    border-radius: 50%;
+    border: none;
+    overflow: hidden;
+    margin-left: 30rpx;
+    margin-right: 30rpx;
+    border: 2px solid #fff;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+}
+
+.user-avatar image {
+    width: 126rpx;
+    height: 126rpx;
+    border-radius: 50%;
+    border: none;
+}
+
+.user-info {
+    color: #ffffff;
+    display: flex;
+    padding: 10rpx 0px;
+    height: 106rpx;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.user-info open-data {
+    color: #ffffff;
+}
+
+.user-info .nickname {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.user-info .utips {
+    font-size: 14px;
+}
+
+.quick-scan {
+    position: fixed;
+    bottom: -260rpx;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.scan-wrap {
+    background: #ffffff;
+    width: 320rpx;
+    height: 320rpx;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.statistic {
+    position: relative;
+    margin: 0 25rpx;
+    top: -80rpx;
+    border-radius: 5px;
+    height: 180rpx;
+    display: flex;
+    flex-direction: row;
+    background: #ffffff;
+}
+
+.statistic .order,.statistic .ma {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.order-num,.ma-num {
+    margin-bottom: 5px;
+    font-size: 25px;
+    color: #4c73ff;
+    font-family: 'Verdana','Microsoft Yahei';
+}
+
+.order-tips,.ma-tips {
+    color: #333333;
+    font-size: 14px;
+}
+
+.list-help {
+    position: relative;
+    top: -80rpx;
+    margin: 25rpx;
+    padding: 10rpx 25rpx;
+    background: #ffffff;
+    font-size: 13px;
+}
+
+.list-help .list-item {
+    font-size: 13px;
+}
+
+.list-help l-list:last-child .list-item {
+    border-bottom: none!important;
+}
+
+.tmpcount l-tag {
+    position: relative;
+    left: 20rpx;
+}
+
+.tmpcount l-icon {
+    display: none;
+}
+
+.customer,.temp {
+    position: relative;
+}
+
+.customer button,.temp button {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #ff3300;
+    opacity: 0;
+    top: 0;
+    left: 0;
+}

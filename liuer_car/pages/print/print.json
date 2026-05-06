@@ -1,0 +1,12 @@
+{
+    "navigationBarTitleText": "生成挪车码",
+    "usingComponents": {
+        "l-input": "../../../miniprogram_npm/lin-ui/input/index",
+        "l-popup": "../../../miniprogram_npm/lin-ui/popup/index",
+        "l-tabs": "../../../miniprogram_npm/lin-ui/tabs/index",
+        "l-tabpanel": "../../../miniprogram_npm/lin-ui/tabpanel/index",
+        "v-chepai": "../../components/chepai/index",
+        "v-sms": "../../components/sms/index",
+        "l-icon": "/miniprogram_npm/lin-ui/icon/index"
+    }
+}

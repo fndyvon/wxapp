@@ -1,0 +1,6 @@
+{
+    "navigationBarTitleText": "挪车",
+    "usingComponents": {
+        "l-icon": "/miniprogram_npm/lin-ui/icon/index"
+    }
+}

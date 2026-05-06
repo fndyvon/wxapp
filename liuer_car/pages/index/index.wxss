@@ -1,0 +1,258 @@
+@import "../../../utils/wxParse/wxParse.wxss";
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.swiper-wrap {
+    width: 100%;
+}
+
+swiper {
+    width: 100%;
+    height: 350rpx;
+}
+
+swiper image {
+    width: 100%;
+    height: 350rpx;
+}
+
+l-grid-item {
+    padding: 23rpx;
+}
+
+.l-grid .side-grid {
+    border-right-width: 0px;
+}
+
+.grid-item {
+    border-width: 0.5rpx!important;
+    border-right-width: 0.5rpx!important;
+    border-bottom-width: 0.5rpx!important;
+    border-top-width: 0rpx!important;
+    border-left-width: 0rpx!important;
+}
+
+.menu-wrap {
+    background: #ffffff;
+}
+
+.grid-item .text {
+    font-size: 26rpx;
+    color: #333333;
+}
+
+.menu-wrap image {
+    width: 64rpx;
+    height: 64rpx;
+}
+
+.menu-wrap l-grid-item text {
+    font-size: 26rpx;
+    color: #444444;
+}
+
+.menu-item text {
+}
+
+.quick-scan-bak {
+    margin-top: 80rpx;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100rpx;
+}
+
+.quick-scan {
+    position: fixed;
+    bottom: -260rpx;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.scan-wrap {
+    background: #ffffff;
+    width: 320rpx;
+    height: 320rpx;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.scan-wrap .scan-text {
+    font-size: 36rpx;
+    color: #555555;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+.scan-img {
+    width: 90rpx;
+    height: 90rpx;
+    margin-bottom: 40rpx;
+}
+
+.tips text {
+    color: #999999;
+    font-size: 30rpx;
+}
+
+.wrap {
+    width: 700rpx;
+    padding: 0 25rpx;
+}
+
+.notice {
+    margin-bottom: 25rpx;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 30rpx;
+    color: #333333;
+    font-size: 28rpx;
+    height: 160rpx;
+}
+
+.notice-title {
+    display: flex;
+    flex-direction: row;
+    align-content: flex-end;
+    justify-content: baseline;
+}
+
+.blue-color {
+    color: #2f79fd;
+    border: 1px solid #2f79fd;
+    margin-right: 12px;
+    font-size: 28rpx;
+}
+
+.notice-good {
+    margin-top: 20rpx;
+}
+
+.notice-good .free {
+    background: #fd2900;
+    color: #ffffff;
+    padding: 3px 12px;
+    border-radius: 5px 20px 20px 0px;
+    margin-right: 10px;
+}
+
+.notice-good .good-price {
+    color: #fd2900;
+}
+
+.advantage {
+    margin-top: 25rpx;
+}
+
+.adv-info {
+    padding-top: 30rpx;
+    background: #ffffff;
+    display: flex;
+    flex-direction: row;
+    padding: 30rpx 50rpx;
+    justify-content: space-between;
+}
+
+.adv-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.adv-text {
+    font-size: 28rpx;
+    text-align: center;
+    margin: 20rpx 0px 6rpx 0px;
+}
+
+.adv-desc {
+    font-size: 24rpx;
+    color: #999;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.adv-desc text {
+    display: block;
+}
+
+.adv-item image {
+    width: 100rpx;
+    height: 100rpx;
+}
+
+.diy-wrap {
+    background: #ffffff;
+    margin-top: 25rpx;
+    padding: 25rpx;
+}
+
+.diy-title {
+    position: relative;
+    height: 50rpx;
+}
+
+.diy-title text {
+    position: absolute;
+    top: 0px;
+    padding-left: 25rpx;
+    font-size: 30rpx!important;
+    color: #666666;
+}
+
+.diy-title text:before {
+    content: '';
+    width: 7rpx;
+    height: 30rpx;
+    position: absolute;
+    left: 0rpx;
+    top: 8rpx;
+    background: #1296db;
+}
+
+.diy-content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 26rpx;
+    color: #666666;
+}
+
+.diy-content image {
+    width: 100%;
+    max-width: 100%;
+}
+
+.demo {
+    position: fixed;
+    left: 50%;
+    bottom: 10%;
+    border-radius: 3px;
+    transform: translate(-50%,0);
+}
+
+.demo-text {
+    display: block;
+    border-radius: 3px;
+    box-shadow: 0 0 10px #000;
+    font-size: 30rpx;
+    margin: 0 auto;
+    background: #347CFD;
+    color: #ffffff;
+    text-align: center;
+    width: 510rpx;
+    height: 80rpx;
+    line-height: 80rpx;
+}

@@ -1,0 +1,34 @@
+<view class="container">
+    <view class="ma-tip">
+        <l-icon color="#fc793e" name="soud" size="30"></l-icon>
+        <text class="text-tip">温馨提示：左滑看到更多操作哦～</text>
+    </view>
+    <view class="ma-list">
+        <l-slide-view height="210" slideWidth="340" width="750" wx:for="{{codes}}" wx:key="id">
+            <view class="left" slot="left">
+                <view class="ma-item">
+                    <view class="ma-media">
+                        <image class="ma-img" src="{{item.qr}}"></image>
+                    </view>
+                    <view class="ma-info">
+                        <text class="ma-che">{{item.chepaihao}}</text>
+                        <text class="ma-mobile">绑定手机：{{item.mobile}}</text>
+                    </view>
+                    <view class="ma-sign" wx:if="{{item.is_test}}">
+                        <image src="../../resource/images/test.png"></image>
+                    </view>
+                </view>
+            </view>
+            <view class="right" slot="right">
+                <view class="change">
+                    <image class="icon" src="../../resource/images/change.png"></image>
+                    <text class="change-text">换绑</text>
+                </view>
+                <view class="del">
+                    <image class="icon" src="../../resource/images/del.png"></image>
+                    <text class="del-text">删除</text>
+                </view>
+            </view>
+        </l-slide-view>
+    </view>
+</view>

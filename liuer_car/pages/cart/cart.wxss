@@ -1,0 +1,195 @@
+.address {
+    background: #ffffff;
+    padding: 0 25rpx;
+}
+
+.wrapper {
+    margin: 25rpx;
+}
+
+.good {
+    background: #ffffff;
+    padding: 16rpx 24rpx;
+    display: flex;
+}
+
+.good-thumb image {
+    width: 180rpx;
+    height: 180rpx;
+}
+
+.good-info {
+    margin-left: 28rpx;
+    padding: 8rpx 0px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: space-around;
+}
+
+.good-title {
+    font-size: 28rpx;
+    font-weight: bold;
+    color: #333333;
+}
+
+.good-desc {
+    font-size: 24rpx;
+    color: #666666;
+}
+
+.good-tips {
+    display: flex;
+    font-size: 24rpx;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.good-tips .good-price {
+    color: #ff3300;
+}
+
+.good-tips .good-num {
+    color: #666666;
+}
+
+.icon-wrapper {
+    font-size: 30rpx!important;
+}
+
+.icon-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.get-address {
+}
+
+.detail {
+    margin-top: 12rpx;
+    background: #ffffff;
+}
+
+.msg {
+}
+
+.quick-scan {
+    position: fixed;
+    bottom: -260rpx;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.scan-wrap {
+    background: #ffffff;
+    width: 320rpx;
+    height: 320rpx;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.pay-info {
+}
+
+.pay-money {
+    margin-top: 25rpx;
+    background: #ffffff;
+    height: 80rpx;
+    line-height: 80rpx;
+    display: flex;
+    justify-content: space-between;
+    font-size: 26rpx;
+    color: #666666;
+    padding: 0 24rpx;
+}
+
+.red-money {
+    color: #ff3300;
+    font-weight: bold;
+}
+
+.to-order {
+    width: 100%;
+    display: flex;
+}
+
+.to-order text {
+    font-size: 26rpx;
+    background: #3683d6;
+    color: #ffffff;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    display: block;
+    height: 80rpx;
+    margin-top: 40rpx;
+    line-height: 80rpx;
+    letter-spacing: 1px;
+}
+
+.add-address {
+    display: flex;
+    padding: 0 25rpx;
+    background: #ffffff;
+    justify-content: space-between;
+    height: 80rpx;
+    line-height: 80rpx;
+}
+
+.addr-left {
+    display: flex;
+    align-items: center;
+    font-size: 24rpx;
+    color: #666666;
+}
+
+.addr-left image,.show-left image {
+    width: 40rpx;
+    height: 40rpx;
+    margin-right: 10rpx;
+}
+
+.addr-arrow image,.show-arrow image {
+    width: 30rpx;
+    height: 30rpx;
+}
+
+.show-info {
+    font-size: 24rpx;
+    color: #666666;
+}
+
+.show-top {
+    display: flex;
+    margin-bottom: 8rpx;
+    align-items: baseline;
+}
+
+.show-address {
+    display: flex;
+    padding: 0px 25rpx;
+    align-items: center;
+    background: #ffffff;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+.truename {
+    margin-right: 24rpx;
+}
+
+.show-side {
+    display: flex;
+    align-items: center;
+}
+
+.liuer_message {
+    height: 80rpx!important;
+    border-radius: 0!important;
+}

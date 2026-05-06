@@ -1,0 +1,24 @@
+@import "../../../utils/wxParse/wxParse.wxss";
+
+.container {
+    width: 100%;
+}
+
+.help-wrap {
+    margin-top: 30rpx!important;
+}
+
+.help-wrap .card-title {
+    font-size: 28rpx!important;
+    color: #444444;
+}
+
+.help-title {
+    font-size: 32rpx!important;
+    margin-bottom: 6rpx;
+}
+
+.help-wrap .content {
+    font-size: 26rpx!important;
+    color: #666666;
+}

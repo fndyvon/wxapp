@@ -1,0 +1,114 @@
+<view bind:tap="onKeyboard" class="chepai">
+    <text class="{{current==0?'active':''}}" data-index="0">{{chepai[0]||''}}</text>
+    <text class="{{current==1?'active':''}}" data-index="1">{{chepai[1]||''}}</text>
+    <text class="dot"></text>
+    <text class="{{current==2?'active':''}}" data-index="2">{{chepai[2]||''}}</text>
+    <text class="{{current==3?'active':''}}" data-index="3">{{chepai[3]||''}}</text>
+    <text class="{{current==4?'active':''}}" data-index="4">{{chepai[4]||''}}</text>
+    <text class="{{current==5?'active':''}}" data-index="5">{{chepai[5]||''}}</text>
+    <text class="{{current==6?'active':''}}" data-index="6">{{chepai[6]||''}}</text>
+    <text class="xin" data-index="7" wx:if="{{current!=7&&!chepai[7]}}">新</text>
+    <text class="dott {{current==7?'active':''}}" data-index="7" wx:if="{{current==7||chepai[7]}}">{{chepai[7]||''}}</text>
+</view>
+<view bind:tap="onSelect" class="province" wx:if="{{province}}">
+    <view class="one">
+        <text data-val="京">京</text>
+        <text data-val="津">津</text>
+        <text data-val="渝">渝</text>
+        <text data-val="沪">沪</text>
+        <text data-val="冀">冀</text>
+        <text data-val="晋">晋</text>
+        <text data-val="辽">辽</text>
+        <text data-val="吉">吉</text>
+        <text data-val="黑">黑</text>
+        <text data-val="苏">苏</text>
+    </view>
+    <view class="two">
+        <text data-val="浙">浙</text>
+        <text data-val="皖">皖</text>
+        <text data-val="闽">闽</text>
+        <text data-val="赣">赣</text>
+        <text data-val="鲁">鲁</text>
+        <text data-val="豫">豫</text>
+        <text data-val="鄂">鄂</text>
+        <text data-val="湘">湘</text>
+        <text data-val="粤">粤</text>
+        <text data-val="琼">琼</text>
+    </view>
+    <view class="three">
+        <text data-val="川">川</text>
+        <text data-val="贵">贵</text>
+        <text data-val="云">云</text>
+        <text data-val="陕">陕</text>
+        <text data-val="甘">甘</text>
+        <text data-val="青">青</text>
+        <text data-val="蒙">蒙</text>
+        <text data-val="桂">桂</text>
+        <text data-val="宁">宁</text>
+        <text data-val="新">新</text>
+    </view>
+    <view class="four">
+        <text bind:tap="onClose" class="other">关闭</text>
+        <text data-val="藏">藏</text>
+        <text data-val="使">使</text>
+        <text data-val="领">领</text>
+        <text data-val="挂">挂</text>
+        <text data-val="警">警</text>
+        <text data-val="学">学</text>
+        <text data-val="港">港</text>
+        <text data-val="澳">澳</text>
+        <view bind:tap="onBack" class="back">
+            <image src="../../resource/images/back.png"></image>
+        </view>
+    </view>
+</view>
+<view bind:tap="onSelect" class="province keyboard" wx:if="{{word}}">
+    <view class="one">
+        <text data-val="1">1</text>
+        <text data-val="2">2</text>
+        <text data-val="3">3</text>
+        <text data-val="4">4</text>
+        <text data-val="5">5</text>
+        <text data-val="6">6</text>
+        <text data-val="7">7</text>
+        <text data-val="8">8</text>
+        <text data-val="9">9</text>
+        <text data-val="0">0</text>
+    </view>
+    <view class="two">
+        <text data-val="Q">Q</text>
+        <text data-val="W">W</text>
+        <text data-val="E">E</text>
+        <text data-val="R">R</text>
+        <text data-val="T">T</text>
+        <text data-val="Y">Y</text>
+        <text data-val="U">U</text>
+        <text data-val="I">I</text>
+        <text data-val="O">O</text>
+        <text data-val="P">P</text>
+    </view>
+    <view class="three">
+        <text data-val="A">A</text>
+        <text data-val="S">S</text>
+        <text data-val="D">D</text>
+        <text data-val="F">F</text>
+        <text data-val="G">G</text>
+        <text data-val="H">H</text>
+        <text data-val="J">J</text>
+        <text data-val="K">K</text>
+        <text data-val="L">L</text>
+    </view>
+    <view class="four">
+        <text bind:tap="onClose" class="other">关闭</text>
+        <text data-val="Z">Z</text>
+        <text data-val="X">X</text>
+        <text data-val="C">C</text>
+        <text data-val="V">V</text>
+        <text data-val="B">B</text>
+        <text data-val="N">N</text>
+        <text data-val="M">M</text>
+        <view bind:tap="onBack" class="back">
+            <image src="../../resource/images/back.png"></image>
+        </view>
+    </view>
+</view>

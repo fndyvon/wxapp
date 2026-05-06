@@ -1,0 +1,55 @@
+{
+    "pages": [
+        "liuer_car/pages/index/index",
+        "liuer_car/pages/auth/auth",
+        "liuer_car/pages/move/move",
+        "liuer_car/pages/my/my",
+        "liuer_car/pages/cart/cart",
+        "liuer_car/pages/bind/bind",
+        "liuer_car/pages/print/print",
+        "liuer_car/pages/qr/qr",
+        "liuer_car/pages/order/order",
+        "liuer_car/pages/detail/detail",
+        "liuer_car/pages/help/help",
+        "liuer_car/pages/ma/ma"
+    ],
+    "window": {
+        "navigationBarTextStyle": "black",
+        "navigationBarTitleText": "首页",
+        "navigationBarBackgroundColor": "#ffffff",
+        "backgroundColor": "#f8f8f8"
+    },
+    "tabBar": {
+        "borderStyle": "white",
+        "position": "bottom",
+        "selectedColor": "#1296db",
+        "color": "#666666",
+        "backgroundColor": "#ffffff",
+        "list": [
+            {
+                "pagePath": "liuer_car/pages/index/index",
+                "text": "首页",
+                "iconPath": "liuer_car/resource/images/tab1.jpg",
+                "selectedIconPath": "liuer_car/resource/images/tab1_hover.jpg"
+            },
+            {
+                "pagePath": "liuer_car/pages/cart/cart",
+                "text": "领码",
+                "iconPath": "liuer_car/resource/images/tab2.png",
+                "selectedIconPath": "liuer_car/resource/images/tab2_hover.png"
+            },
+            {
+                "pagePath": "liuer_car/pages/my/my",
+                "text": "我的",
+                "iconPath": "liuer_car/resource/images/tab4.png",
+                "selectedIconPath": "liuer_car/resource/images/tab4_hover.png"
+            }
+        ]
+    },
+    "navigateToMiniProgramAppIdList": [],
+    "permission": {
+        "scope.userLocation": {
+          "desc": "你的位置信息将用于小程序位置接口的效果展示"
+        }
+      }
+}

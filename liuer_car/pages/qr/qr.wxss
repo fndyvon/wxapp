@@ -1,0 +1,47 @@
+.container {
+    margin: 0 20rpx;
+}
+
+.tip-qr {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background: #F9E58F;
+    margin-bottom: 20rpx;
+}
+
+.tip-qr .tip {
+    padding: 20rpx;
+    color: #666666;
+    font-size: 26rpx;
+    line-height: 1.8;
+}
+
+.qr-view {
+    display: flex;
+    justify-content: center;
+}
+
+.qr-view image {
+    width: 710rpx;
+    height: 907rpx;
+}
+
+.qr-do {
+    display: none;
+}
+
+.qr-save {
+    margin-top: 20rpx;
+}
+
+.qr-save .qr-save-text {
+    display: block;
+    border-radius: 3px;
+    height: 90rpx;
+    line-height: 90rpx;
+    color: #ffffff;
+    font-size: 28rpx;
+    text-align: center;
+    background: #3C74FD;
+}
